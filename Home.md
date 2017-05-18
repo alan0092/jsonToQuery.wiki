@@ -6,4 +6,6 @@ Functionality
 
 Working Example
 
+* Create the next folder: c:/jsonToQuery/
+
 * Run src/jsonToQuery/Main.java file
