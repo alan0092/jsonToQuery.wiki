@@ -2,4 +2,12 @@
 
 * JSON
 
-* Maven 
+* Maven
+
+* JUnit 4
+
+* MySQL 
+
+ 
+
+
